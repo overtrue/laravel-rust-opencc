@@ -1,0 +1,9 @@
+OpenCC dictionaries by BYVoid and OpenCC contributors
+https://github.com/BYVoid/OpenCC/tree/master/data/dictionary
+Apache License 2.0 (see LICENSE-APACHE)
+
+Source snapshot: https://github.com/overtrue/php-opencc/tree/fdeb3739bdd36434332bb6dca714a4b082edbd38/data
+The PHP package and its regression fixtures are copyright (c) 2022 overtrue (MIT).
+The dictionaries were combined according to the PHP package's Dictionary::get
+and converted to UTF-8 TSV files. Each file represents a single conversion stage.
+The s2twp and tw2sp files contain only the Taiwan phrase conversion stage.

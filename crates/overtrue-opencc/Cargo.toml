@@ -1,0 +1,18 @@
+[package]
+name = "overtrue-opencc"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT AND Apache-2.0"
+readme.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "OpenCC phrase-based conversion for Simplified, Traditional, Taiwanese, Hong Kong and Japanese Chinese characters."
+keywords = ["opencc", "chinese", "traditional", "simplified", "conversion"]
+
+[dependencies]
+aho-corasick = "1"
+
+[[bin]]
+name = "opencc"
+path = "src/main.rs"

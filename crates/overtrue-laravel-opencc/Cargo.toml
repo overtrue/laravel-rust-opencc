@@ -1,0 +1,15 @@
+[package]
+name = "overtrue-laravel-opencc"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+readme.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "OpenCC conversion service provider for Laravel Rust."
+keywords = ["opencc", "chinese", "laravel", "traditional", "simplified"]
+
+[dependencies]
+laravel-rust.workspace = true
+overtrue-opencc = { version = "0.1.0", path = "../overtrue-opencc" }
